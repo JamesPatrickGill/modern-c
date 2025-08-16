@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Usage: ./compile.sh path/to/file.c
+# Usage: ./compile.sh path/to/file.c [args...]
 # Compiles a C file with c99 standard and Wall flags
 # Output executable has same name and location as source file
 # Optionally runs the executable if compilation succeeds
@@ -19,7 +19,8 @@ if [ $? -eq 0 ]; then
     echo "Compilation successful: $OUTPUT_FILE"
     echo "Running..."
     echo "---"
-    "$OUTPUT_FILE"
+    shift
+    "$OUTPUT_FILE" "$@"
 else
     echo "Compilation failed"
     exit 1
