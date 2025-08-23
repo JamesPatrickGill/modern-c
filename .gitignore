@@ -1,0 +1,11 @@
+# Compiled C programs (executable files without extension)
+level_1/examples/*
+!level_1/examples/*.c
+level_1/exercises/*
+!level_1/exercises/*.c
+
+# General compiled files
+*.o
+*.exe
+*.out
+a.out
